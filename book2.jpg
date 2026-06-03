@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Link and List Styling</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Student Portal</h1>
+    <ul class="menu">
+        <li><a href="https://www.google.com">Home</a></li>
+        <li><a href="https://www.youtube.com">Courses</a></li>
+        <li><a href="https://www.wikipedia.org">About</a></li>
+        <li><a href="https://www.github.com">Contact</a></li>
+    </ul>
+
+    <h2>Available Subjects</h2>
+    <ul class="subjects">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+    </ul>
+    <p>
+        Visit <a href="https://www.google.com">Click Here</a> for more details.
+    </p>
+</body>
+</html>

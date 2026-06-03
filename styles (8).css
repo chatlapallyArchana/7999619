@@ -1,0 +1,85 @@
+/* Desktop styles */
+
+body {
+    margin: 0;
+    font-family: Arial;
+    text-align: center;
+}
+
+header {
+    background-color: blue;
+    color: white;
+    padding: 3vh;
+    font-size: 2vw;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: lightgray;
+    padding: 2vh;
+}
+
+nav a {
+    margin: 0 2%;
+    text-decoration: none;
+    color: black;
+    font-size: 1.5vw;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 5%;
+}
+
+.box {
+    width: 60%;
+}
+
+img {
+    width: 50%;
+    height: auto;
+}
+
+h2 {
+    font-size: 2vw;
+}
+
+p {
+    font-size: 1.2vw;
+}
+
+/* Media Query for screens smaller than 768px */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 10px 0;
+        font-size: 4vw;
+    }
+
+    img {
+        width: 80%;
+    }
+
+    h1 {
+        font-size: 6vw;
+    }
+
+    h2 {
+        font-size: 5vw;
+    }
+
+    p {
+        font-size: 4vw;
+    }
+
+    .box {
+        width: 90%;
+    }
+}

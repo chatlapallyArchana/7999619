@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Gallery</title>
+
+    <style>
+        .eventImage {
+            border: 2px solid black;
+            width: 150px;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Community Event Gallery</h2>
+    <table border="1">
+        <tr>
+            <td>
+                <img src="food1.jpg" alt="Food Event" title="Food Event" class="eventImage">
+                <p>Food Festival</p>
+            </td>
+            <td>
+                <img src="book1.jpg" alt="Book Event" title="Book Event" class="eventImage">
+                <p>Book Fair</p>
+            </td>
+            <td>
+                <img src="dance1.jpg" alt="Dance Event" title="Dance Event" class="eventImage">
+                <p>Dance Show</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img src="food2.jpg" alt="Food Event" title="Food Event" class="eventImage">
+                <p>Food Competition</p>
+            </td>
+            <td>
+                <img src="book2.jpg" alt="Book Event" title="Book Event" class="eventImage">
+                <p>Reading Event</p>
+            </td>
+            <td>
+                <img src="dance2.jpg" alt="Dance Event" title="Dance Event" class="eventImage">
+                <p>Cultural Dance</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

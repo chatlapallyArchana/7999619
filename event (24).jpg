@@ -1,0 +1,28 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+/* Event Card */
+.eventCard {
+    border: 2px solid blue;
+    padding: 20px;
+    margin: 20px;
+    background-color: lightyellow;
+}
+
+/* Outline for selected field */
+.selected {
+    outline: 3px solid red;
+    padding: 10px;
+}
+
+/* Visibility hidden */
+.hiddenText {
+    visibility: hidden;
+}
+
+/* Display none */
+.noneText {
+    display: none;
+}

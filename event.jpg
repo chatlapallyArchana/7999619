@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap </title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+<div class="container my-5">
+
+    <h1 class="text-center text-primary mb-5">Bootstrap </h1>
+
+    <!-- Task 1 -->
+    <section class="mb-5">
+        <h2>1. Bootstrap Setup</h2>
+        <p class="text-success">Bootstrap linked successfully</p>
+    </section>
+
+    <!-- Task 2 -->
+    <section class="mb-5">
+        <h2>2. Structure</h2>
+        <button class="btn btn-primary">Bootstrap Button</button>
+    </section>
+
+    <!-- Task 3 -->
+    <section class="mb-5">
+        <h2>3. Responsive Grid</h2>
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-4 bg-primary text-white p-3">Column 1</div>
+            <div class="col-12 col-md-6 col-lg-4 bg-success text-white p-3">Column 2</div>
+            <div class="col-12 col-md-12 col-lg-4 bg-danger text-white p-3">Column 3</div>
+        </div>
+    </section>
+
+    <!-- Task 4 -->
+    <section class="mb-5">
+        <h2>4. Column Layout</h2>
+        <div class="row">
+            <div class="col-md-3 bg-light p-3">Sidebar</div>
+            <div class="col-md-9 bg-info p-3">Content</div>
+        </div>
+    </section>
+
+    <!-- Task 5 -->
+    <section class="mb-5">
+        <h2>5. Alignment</h2>
+        <div class="row justify-content-center align-items-center" style="height:150px;">
+            <div class="col-4 bg-warning text-center p-3">Centered Box</div>
+        </div>
+    </section>
+
+    <!-- Task 6 -->
+    <section class="mb-5">
+        <h2>6. Flexbox</h2>
+        <div class="d-flex flex-column flex-md-row bg-dark text-white p-3">
+            <div class="p-2">Home</div>
+            <div class="p-2">About</div>
+            <div class="p-2">Contact</div>
+        </div>
+    </section>
+
+    <!-- Task 7 -->
+    <section class="mb-5">
+        <h2>7. Typography</h2>
+        <h1 class="display-4">Display Heading</h1>
+        <p class="lead">Lead Text</p>
+        <p class="fw-bold">Bold Text</p>
+        <p class="text-uppercase">uppercase text</p>
+    </section>
+
+    <!-- Task 8 -->
+    <section class="mb-5">
+        <h2>8. Forms</h2>
+        <input type="text" class="form-control mb-2" placeholder="Name">
+        <input type="email" class="form-control mb-2" placeholder="Email">
+        <button class="btn btn-success">Register</button>
+    </section>
+
+    <!-- Task 9 -->
+    <section class="mb-5">
+        <h2>9. Buttons</h2>
+        <button class="btn btn-primary">Primary</button>
+        <button class="btn btn-secondary">Secondary</button>
+        <button class="btn btn-outline-danger">Outline</button>
+    </section>
+
+    <!-- Task 10 -->
+    <section class="mb-5">
+        <h2>10. Navbar</h2>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Logo</a>
+            </div>
+        </nav>
+    </section>
+
+    <!-- Task 11 -->
+    <section class="mb-5">
+        <h2>11. Card</h2>
+        <div class="card" style="width: 18rem;">
+            <img src="https://picsum.photos/150">
+            <div class="card-body">
+                <h5 class="card-title">Profile Card</h5>
+            </div>
+        </div>
+    </section>
+
+    <!-- Task 12 -->
+    <section class="mb-5 bg-light p-4 m-3">
+        <h2>12. Spacing Utilities</h2>
+    </section>
+
+    <!-- Task 13 -->
+    <section class="mb-5 bg-primary text-white p-4">
+        <h2>13. Colors & Background</h2>
+    </section>
+
+    <!-- Task 14 -->
+    <section class="mb-5 d-none d-md-block bg-success text-white p-3">
+        <h2>14. Visible on Tablet+</h2>
+    </section>
+
+    <!-- Task 15 -->
+    <section class="mb-5">
+        <h2>15. Borders & Shadows</h2>
+        <img src="https://via.placeholder.com/100" class="rounded-circle border border-primary border-3">
+        <div class="card shadow-lg p-3 mt-3">Shadow Card</div>
+    </section>
+
+    <!-- Task 16 -->
+    <section class="mb-5 position-relative">
+        <h2>16. Positioning</h2>
+        <img src="https://via.placeholder.com/150">
+        <span class="position-absolute top-0 start-100 translate-middle badge bg-danger">New</span>
+    </section>
+
+    <!-- Task 17 -->
+    <section class="mb-5">
+        <h2>17. Icons</h2>
+        <i class="bi bi-facebook fs-2"></i>
+        <i class="bi bi-instagram fs-2"></i>
+        <i class="bi bi-twitter fs-2"></i>
+    </section>
+
+    <!-- Task 18 -->
+    <section class="mb-5">
+        <h2>18. Modal</h2>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">Open Modal</button>
+
+        <div class="modal fade" id="myModal">
+            <div class="modal-dialog">
+                <div class="modal-content p-4">
+                    This is Bootstrap Modal
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Task 19 -->
+    <section class="mb-5">
+        <h2>19. Custom Style Example</h2>
+        <button class="btn btn-lg btn-warning rounded-pill">Customized Button</button>
+    </section>
+
+</div>
+
+<!-- Fixed Footer -->
+<footer class="position-fixed bottom-0 bg-dark text-white w-100 text-center p-2">
+    Bootstrap Footer
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

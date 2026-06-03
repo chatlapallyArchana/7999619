@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Promo Video</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        video {
+            width: 500px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Event Promo Video</h2>
+
+<video controls oncanplay="videoReady()">
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+</video>
+
+<p id="message"></p>
+
+<input type="text" placeholder="Enter your name">
+
+<script>
+
+function videoReady() {
+    document.getElementById("message").innerHTML =
+    "Video ready to play";
+}
+
+window.onbeforeunload = function() {
+    return "Your form is not completed!";
+}
+
+</script>
+
+</body>
+</html>

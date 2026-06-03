@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Syntax and Comments</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>Welcome Student</h1>
+
+    <p>This page shows clean CSS syntax with comments.</p>
+
+    <button class="cta-button">Click Here</button>
+
+</body>
+</html>
